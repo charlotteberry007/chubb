@@ -1,0 +1,2 @@
+The list of transactions are :
+debt = 20l
